@@ -1,0 +1,7 @@
+{:paths ["src"]
+ :deps
+ {metosin/malli {:mvn/version "0.16.1"}
+  com.lambdaisland/glogi {:git/url "https://github.com/lambdaisland/glogi"
+                          :git/sha "30328a045141717aadbbb693465aed55f0904976"}
+  logseq/clj-fractional-indexing        {:git/url "https://github.com/logseq/clj-fractional-indexing"
+                                         :git/sha "1087f0fb18aa8e25ee3bbbb0db983b7a29bce270"}}}
